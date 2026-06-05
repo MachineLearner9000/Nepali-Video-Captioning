@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% block title %}Videos{% endblock %}
+{% block content %}
+<div class="container-fluid py-4">
+    <h1 class="mb-4">Videos</h1>
+
+    {% if error %}
+        <div class="alert alert-danger" role="alert">{{ error }}</div>
+    {% endif %}
+
+    <div class="row g-4 mb-4">
+        <div class="col-12 col-lg-6">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body p-4">
+                    <h2 class="h4 mb-3">Add New Video</h2>
+                    <form method="post">
+                        {% csrf_token %}
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">YouTube URL:</label>
+                            <input type="url" class="form-control" name="youtube_url" placeholder="https://youtu.be/..." required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Add Video</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-6">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body p-4">
+                    <h2 class="h4 mb-3">How Processing Works</h2>
+                    <ul class="mb-0 text-muted lh-lg">
+                        <li><strong>Pending:</strong> Queued for processing. You can click 'Trigger Process'.</li>
+                        <li><strong>Processing:</strong> Worker is downloading and scene detecting.</li>
+                        <li><strong>Done:</strong> Clips are ready for annotators.</li>
+                        <li><strong>Failed:</strong> Error during download or clipping.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th class="ps-4">Title</th>
+                            <th>Status</th>
+                            <th>Created</th>
+                            <th class="text-end pe-4">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for video in videos %}
+                            <tr>
+                                <td style="padding: 0.5rem;">
+                    <a href="{% url 'admin_panel:video_detail' video.id %}">{{ video.title|default:video.youtube_url }}</a>
+                </td>
+                                <td>
+                                    {% if video.status == 'pending' %}
+                                        <span class="badge bg-warning text-dark">Pending</span>
+                                    {% elif video.status == 'processing' %}
+                                        <span class="badge bg-info text-dark">
+                                            <span class="spinner-border spinner-border-sm me-1" role="status" aria-hidden="true"></span>
+                                            Processing
+                                        </span>
+                                    {% elif video.status == 'done' %}
+                                        <span class="badge bg-success">Done</span>
+                                    {% elif video.status == 'failed' %}
+                                        <span class="badge bg-danger">Failed</span>
+                                    {% else %}
+                                        <span class="badge bg-secondary">{{ video.status }}</span>
+                                    {% endif %}
+                                </td>
+                                <td class="text-muted">{{ video.created_at|date:"M d, Y" }}</td>
+                                <td class="text-end pe-4">
+                                    {% if video.status == 'pending' %}
+                                    <a href="{% url 'admin_panel:force_process' video.id %}" class="btn btn-success btn-sm">Trigger Process</a>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                        {% empty %}
+                            <tr><td colspan="4" class="text-center py-4 text-muted">No videos yet</td></tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

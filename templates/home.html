@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="card shadow-sm border-0">
+    <div class="card-body p-md-5">
+        <h1 class="card-title mb-4">Welcome to the Nepali Video Annotator</h1>
+        
+        {% if not user.is_authenticated %}
+        <div class="mb-5">
+            <a href="/login/" class="btn btn-primary btn-lg fw-bold">Login to Start Annotating</a>
+        </div>
+        {% endif %}
+
+        <hr class="my-5 text-muted">
+
+        <h2 class="mb-3">Annotation Guidelines</h2>
+        
+        <div class="alert alert-info border-start border-5 border-info fs-5 lh-lg mb-5" role="alert">
+            <strong>Important:</strong> Annotations should clearly be in <strong>Nepali</strong>. 
+            It is fine if you type in <strong>Roman text (English alphabet)</strong> for the 3 slots. 
+            Later, these will be exported by the admin and converted to proper Nepali script. 
+            Keep it very simple!
+        </div>
+
+        <h3 class="mb-3">Project Overview</h3>
+        <p class="mb-3 lh-lg">
+            This is a web application for annotating short video clips with Nepali language labels. Annotators see one video clip at a time and label it across three dimensions:
+        </p>
+        
+        <ul class="lh-lg mb-0 ps-4">
+            <li><strong>Slot 1 - Background & Object:</strong> (e.g., "outdoor_market", "road", "kitchen_utensil")</li>
+            <li><strong>Slot 2 - Subject:</strong> (e.g., "woman", "child", "vehicle", "animal")</li>
+            <li><strong>Slot 3 - Action:</strong> (e.g., "walking", "cooking", "talking", "selling")</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}

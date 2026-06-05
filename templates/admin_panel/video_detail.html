@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Video Detail{% endblock %}
+{% block content %}
+<div class="container py-4">
+  <h2 class="mb-4">Video Detail</h2>
+  <div class="card mb-4 shadow-sm">
+    <div class="card-body">
+      <h5 class="card-title">{{ video.title|default:video.youtube_url }}</h5>
+      <p class="card-text">
+        <strong>Status:</strong> <span class="badge {% if video.status == 'pending' %}bg-warning text-dark{% elif video.status == 'processing' %}bg-info text-dark{% elif video.status == 'done' %}bg-success{% else %}bg-secondary{% endif %}">{{ video.status }}</span><br>
+        <strong>Added by:</strong> {{ video.added_by.username }}<br>
+        <strong>Created:</strong> {{ video.created_at|date:"M d, Y H:i" }}<br>
+        {% if video.processed_at %}<strong>Processed:</strong> {{ video.processed_at|date:"M d, Y H:i" }}{% endif %}
+      </p>
+    </div>
+  </div>
+
+  <h4 class="mb-3">Processing Log</h4>
+  {% if logs %}
+    <div class="table-responsive">
+      <table class="table table-sm table-hover align-middle">
+        <thead class="table-light">
+          <tr>
+            <th>Started</th>
+            <th>Finished</th>
+            <th>Clips Found</th>
+            <th>Clips Saved</th>
+            <th>Success</th>
+            <th>Message</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for log in logs %}
+          <tr>
+            <td>{{ log.started_at|date:"M d, H:i" }}</td>
+            <td>{{ log.finished_at|date:"M d, H:i" }}</td>
+            <td>{{ log.clips_found }}</td>
+            <td>{{ log.clips_saved }}</td>
+            <td>{% if log.success %}<span class="badge bg-success">✔</span>{% else %}<span class="badge bg-danger">✘</span>{% endif %}</td>
+            <td>{{ log.log_output|default:"-" }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p class="text-muted">No processing logs available for this video.</p>
+  {% endif %}
+
+  <div class="mt-4 d-flex justify-content-between">
+    <a href="{% url 'admin_panel:video_list' %}" class="btn btn-secondary">← Back to list</a>
+    {% if video.status == 'pending' %}
+      <a href="{% url 'admin_panel:force_process' video.id %}" class="btn btn-primary">Trigger Processing</a>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

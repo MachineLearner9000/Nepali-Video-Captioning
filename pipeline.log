@@ -1,0 +1,852 @@
+INFO 2026-05-27 17:41:15,262 jobs APScheduler started.
+INFO 2026-05-27 17:41:34,838 jobs APScheduler started.
+INFO 2026-05-27 17:41:57,279 pipeline Processing video: https://www.youtube.com/watch?v=-pGwHVba8HY&pp=ygUPa2hhc2kgbWFoYSBqb2Rp
+INFO 2026-05-27 17:41:57,280 pipeline Downloading video from YouTube (ID: -pGwHVba8HY). This may take a few minutes...
+INFO 2026-05-27 17:41:59,364 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-27 17:42:53,911 pipeline Processing video: https://www.youtube.com/watch?v=VT71Yy-c_54
+INFO 2026-05-27 17:42:53,912 pipeline Downloading video from YouTube (ID: VT71Yy-c_54). This may take a few minutes...
+INFO 2026-05-27 17:43:05,062 pipeline Download complete! Title: 'Will AI help us, or make us dependent? - A Tale of Two Cities'.
+INFO 2026-05-27 17:43:05,062 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-27 17:43:17,150 pipeline Scene detection complete! Found 28 valid clips.
+INFO 2026-05-27 17:43:17,166 pipeline Done: 28 clips saved.
+INFO 2026-05-27 17:45:57,536 jobs APScheduler started.
+INFO 2026-05-27 17:50:57,515 pipeline No pending videos to process.
+INFO 2026-05-27 17:58:20,211 jobs APScheduler started.
+INFO 2026-05-27 17:58:30,410 jobs APScheduler started.
+INFO 2026-05-27 18:00:38,829 jobs APScheduler started.
+INFO 2026-05-27 18:01:02,176 jobs APScheduler started.
+INFO 2026-05-27 18:01:37,125 jobs APScheduler started.
+INFO 2026-05-27 18:02:15,054 jobs APScheduler started.
+INFO 2026-05-27 18:06:29,848 jobs APScheduler started.
+INFO 2026-05-27 18:06:59,005 jobs APScheduler started.
+INFO 2026-05-27 18:08:44,469 pipeline Processing video: https://youtu.be/xXL0gMo9Lso
+INFO 2026-05-27 18:08:44,471 pipeline Downloading video from YouTube (ID: xXL0gMo9Lso). This may take a few minutes...
+INFO 2026-05-27 18:10:20,482 pipeline Download complete! Title: 'Agents, RAG, and Reasoning Models'.
+INFO 2026-05-27 18:10:20,482 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-27 18:11:59,000 pipeline No pending videos to process.
+INFO 2026-05-27 18:13:18,334 pipeline Scene detection complete! Found 6 valid clips.
+INFO 2026-05-27 18:13:18,346 pipeline Done: 6 clips saved.
+INFO 2026-05-27 18:16:59,001 pipeline No pending videos to process.
+INFO 2026-05-27 18:21:58,994 pipeline No pending videos to process.
+INFO 2026-05-27 18:26:59,006 pipeline No pending videos to process.
+INFO 2026-05-29 10:53:22,610 jobs APScheduler started.
+INFO 2026-05-29 10:58:22,586 pipeline No pending videos to process.
+INFO 2026-05-29 11:03:22,606 pipeline No pending videos to process.
+INFO 2026-05-29 11:08:22,588 pipeline No pending videos to process.
+INFO 2026-05-29 11:13:22,589 pipeline No pending videos to process.
+INFO 2026-05-29 11:18:22,598 pipeline No pending videos to process.
+INFO 2026-05-29 11:23:22,588 pipeline No pending videos to process.
+INFO 2026-05-29 11:57:09,662 jobs APScheduler started.
+INFO 2026-05-29 11:57:57,491 jobs APScheduler started.
+INFO 2026-05-29 11:58:01,958 jobs APScheduler started.
+INFO 2026-05-29 12:40:14,951 pipeline Processing video: https://youtu.be/a7SrELch4_I?si=2BVtTBRBTeaWMQf2
+INFO 2026-05-29 12:40:14,951 pipeline Downloading video from YouTube (ID: a7SrELch4_I). This may take a few minutes...
+INFO 2026-05-29 12:40:19,630 pipeline Download complete! Title: 'Ekdev Limbu - Chameli [Official Music Video]'.
+INFO 2026-05-29 12:40:19,630 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 12:40:41,998 pipeline Processing video: https://youtu.be/jWOsgaebblE?si=1Ik9cjilLT1RUba8
+INFO 2026-05-29 12:40:41,998 pipeline Downloading video from YouTube (ID: jWOsgaebblE). This may take a few minutes...
+INFO 2026-05-29 12:40:47,523 pipeline Download complete! Title: 'Nyauli Banaima || BARISTHA BALARAM || Movie Official Song 2025 || Bijay Baral, Samriddhi Aryal'.
+INFO 2026-05-29 12:40:47,524 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 12:41:00,966 pipeline Processing video: https://youtu.be/EApB0e646Nk?si=mPyPNZHTRZxuc6ox
+INFO 2026-05-29 12:41:00,966 pipeline Downloading video from YouTube (ID: EApB0e646Nk). This may take a few minutes...
+INFO 2026-05-29 12:41:04,740 pipeline Download complete! Title: 'DOKO BUNNE (Official Song) | KUMARI Movie | Keher Limbu | Abishek Khadka, Aakriti Rajbhandari'.
+INFO 2026-05-29 12:41:04,740 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 12:42:23,795 pipeline Scene detection complete! Found 17 valid clips.
+INFO 2026-05-29 12:42:23,820 pipeline Done: 17 clips saved.
+INFO 2026-05-29 12:42:49,087 pipeline Scene detection complete! Found 38 valid clips.
+INFO 2026-05-29 12:42:49,108 pipeline Done: 38 clips saved.
+INFO 2026-05-29 12:43:03,057 pipeline Scene detection complete! Found 36 valid clips.
+INFO 2026-05-29 12:43:03,073 pipeline Done: 36 clips saved.
+INFO 2026-05-29 14:02:12,055 jobs APScheduler started.
+INFO 2026-05-29 14:07:12,047 pipeline No pending videos to process.
+INFO 2026-05-29 14:11:43,281 jobs APScheduler started.
+INFO 2026-05-29 14:16:43,268 pipeline No pending videos to process.
+INFO 2026-05-29 14:21:43,277 pipeline No pending videos to process.
+INFO 2026-05-29 14:26:17,274 pipeline Processing video: https://youtu.be/HAcLoqZO-Z0?si=gJN6bPj55VOf03x6
+INFO 2026-05-29 14:26:17,274 pipeline Downloading video from YouTube (ID: HAcLoqZO-Z0). This may take a few minutes...
+INFO 2026-05-29 14:26:20,520 pipeline Processing video: https://youtu.be/JqZ7Owwt2Cw?si=3I1hY2iO4oZdrEHi
+INFO 2026-05-29 14:26:20,521 pipeline Downloading video from YouTube (ID: JqZ7Owwt2Cw). This may take a few minutes...
+INFO 2026-05-29 14:26:30,965 pipeline Download complete! Title: 'Sushant KC - Bardali ft. Indrakala Rai (Official Music Video)'.
+INFO 2026-05-29 14:26:30,966 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 14:26:33,090 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 14:26:48,008 pipeline Processing video: https://youtu.be/Po6u6iT4YnU?si=nFxAcgSA0OwKGRnp
+INFO 2026-05-29 14:26:48,008 pipeline Downloading video from YouTube (ID: Po6u6iT4YnU). This may take a few minutes...
+INFO 2026-05-29 14:26:56,880 pipeline Download complete! Title: 'Sushant KC - Pahuna (Official Music Video)'.
+INFO 2026-05-29 14:26:56,880 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 14:28:25,359 pipeline Scene detection complete! Found 24 valid clips.
+INFO 2026-05-29 14:28:25,382 pipeline Done: 24 clips saved.
+INFO 2026-05-29 14:29:04,087 pipeline Scene detection complete! Found 16 valid clips.
+INFO 2026-05-29 14:29:04,102 pipeline Done: 16 clips saved.
+INFO 2026-05-29 14:29:13,576 pipeline Scene detection complete! Found 7 valid clips.
+INFO 2026-05-29 14:29:13,586 pipeline Done: 7 clips saved.
+INFO 2026-05-29 14:29:54,317 pipeline Processing video: https://youtu.be/p7wDS1VV3n4?si=2nH1sAIu8tzbl1Yv
+INFO 2026-05-29 14:29:54,317 pipeline Downloading video from YouTube (ID: p7wDS1VV3n4). This may take a few minutes...
+INFO 2026-05-29 14:30:07,921 pipeline Download complete! Title: 'RUKUM MAIKOT - New Nepali Movie khusma Song 2024 | Ft. Dhiraj Magar, Upasana Singh Thakuri'.
+INFO 2026-05-29 14:30:07,921 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 14:30:38,258 pipeline Processing video: https://youtu.be/fcBKV-B8iA8?si=AsiujWUigM8dr5rk
+INFO 2026-05-29 14:30:38,258 pipeline Downloading video from YouTube (ID: fcBKV-B8iA8). This may take a few minutes...
+INFO 2026-05-29 14:30:39,759 pipeline Processing video: https://youtu.be/xIZISD1JqoQ?si=5kODx8JowIw-JVIp
+INFO 2026-05-29 14:30:39,759 pipeline Downloading video from YouTube (ID: xIZISD1JqoQ). This may take a few minutes...
+INFO 2026-05-29 14:30:57,550 pipeline Processing video: https://youtu.be/49l3WFQe0Q4?si=cVRJAnQ4WykDH7x0
+INFO 2026-05-29 14:30:57,550 pipeline Downloading video from YouTube (ID: 49l3WFQe0Q4). This may take a few minutes...
+INFO 2026-05-29 14:31:05,264 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 14:31:07,265 pipeline Download complete! Title: 'ST MAN - KALI KALI FT. YUNG 22 & BIG NORZZA ( OFFICAL MUSIC VIDEO )'.
+INFO 2026-05-29 14:31:07,266 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 14:31:15,450 pipeline Download complete! Title: 'PHOOL HOINA - "ROSE" Movie Song || Pradeep Khadka, Miruna Magar || Pratap Das, Prabisha Adhikari'.
+INFO 2026-05-29 14:31:15,452 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 14:31:27,811 pipeline Processing video: https://youtu.be/BN4k9I88D5g?si=a0ppZoXW6Fsxx0FB
+INFO 2026-05-29 14:31:27,811 pipeline Downloading video from YouTube (ID: BN4k9I88D5g). This may take a few minutes...
+ERROR 2026-05-29 14:31:42,609 downloader Failed to download https://youtu.be/BN4k9I88D5g?si=a0ppZoXW6Fsxx0FB: [WinError 32] The process cannot access the file because it is being used by another process: 'media\\processing\\BN4k9I88D5g.temp.mp4' -> 'media\\processing\\BN4k9I88D5g.mp4'
+ERROR 2026-05-29 14:31:42,609 pipeline Pipeline failed for https://youtu.be/BN4k9I88D5g?si=a0ppZoXW6Fsxx0FB
+Traceback (most recent call last):
+  File "D:\video_system\apps\videos\services\pipeline.py", line 55, in process_next_pending_video
+    video_path, title = download_video(video.youtube_url, youtube_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\apps\videos\services\downloader.py", line 27, in download_video
+    info = ydl.extract_info(youtube_url, download=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1687, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1698, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1854, in __extract_info
+    return self.process_ie_result(ie_result, download, extra_info)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1913, in process_ie_result
+    ie_result = self.process_video_result(ie_result, download=download)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3096, in process_video_result
+    self.process_info(new_info)
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 189, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3622, in process_info
+    replace_info_dict(self.post_process(dl_filename, info_dict, files_to_move))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3808, in post_process
+    info = self.run_all_pps('post_process', info, additional_pps=info.get('__postprocessors'))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3790, in run_all_pps
+    info = self.run_pp(pp, info)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3768, in run_pp
+    files_to_delete, infodict = pp.run(infodict)
+                                ^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\postprocessor\common.py", line 23, in run
+    ret = func(self, info, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\postprocessor\common.py", line 128, in wrapper
+    return func(self, info)
+           ^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\postprocessor\ffmpeg.py", line 833, in run
+    os.rename(temp_filename, filename)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'media\\processing\\BN4k9I88D5g.temp.mp4' -> 'media\\processing\\BN4k9I88D5g.mp4'
+INFO 2026-05-29 14:33:04,629 pipeline Scene detection complete! Found 37 valid clips.
+INFO 2026-05-29 14:33:04,667 pipeline Done: 37 clips saved.
+INFO 2026-05-29 14:33:49,030 pipeline Processing video: https://youtu.be/mdvJJMAjZlc?si=dgyL_7WmAGQgNKTz
+INFO 2026-05-29 14:33:49,030 pipeline Downloading video from YouTube (ID: mdvJJMAjZlc). This may take a few minutes...
+ERROR 2026-05-29 14:34:05,923 downloader Failed to download https://youtu.be/mdvJJMAjZlc?si=dgyL_7WmAGQgNKTz: [WinError 32] The process cannot access the file because it is being used by another process: 'media\\processing\\mdvJJMAjZlc.temp.mp4' -> 'media\\processing\\mdvJJMAjZlc.mp4'
+ERROR 2026-05-29 14:34:05,926 pipeline Pipeline failed for https://youtu.be/mdvJJMAjZlc?si=dgyL_7WmAGQgNKTz
+Traceback (most recent call last):
+  File "D:\video_system\apps\videos\services\pipeline.py", line 55, in process_next_pending_video
+    video_path, title = download_video(video.youtube_url, youtube_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\apps\videos\services\downloader.py", line 27, in download_video
+    info = ydl.extract_info(youtube_url, download=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1687, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1698, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1854, in __extract_info
+    return self.process_ie_result(ie_result, download, extra_info)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1913, in process_ie_result
+    ie_result = self.process_video_result(ie_result, download=download)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3096, in process_video_result
+    self.process_info(new_info)
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 189, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3622, in process_info
+    replace_info_dict(self.post_process(dl_filename, info_dict, files_to_move))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3808, in post_process
+    info = self.run_all_pps('post_process', info, additional_pps=info.get('__postprocessors'))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3790, in run_all_pps
+    info = self.run_pp(pp, info)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3768, in run_pp
+    files_to_delete, infodict = pp.run(infodict)
+                                ^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\postprocessor\common.py", line 23, in run
+    ret = func(self, info, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\postprocessor\common.py", line 128, in wrapper
+    return func(self, info)
+           ^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\postprocessor\ffmpeg.py", line 833, in run
+    os.rename(temp_filename, filename)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'media\\processing\\mdvJJMAjZlc.temp.mp4' -> 'media\\processing\\mdvJJMAjZlc.mp4'
+INFO 2026-05-29 14:34:11,850 pipeline Scene detection complete! Found 33 valid clips.
+INFO 2026-05-29 14:34:11,867 pipeline Done: 33 clips saved.
+INFO 2026-05-29 14:34:41,256 pipeline Scene detection complete! Found 19 valid clips.
+INFO 2026-05-29 14:34:41,269 pipeline Done: 19 clips saved.
+INFO 2026-05-29 14:34:49,911 pipeline Scene detection complete! Found 22 valid clips.
+INFO 2026-05-29 14:34:49,923 pipeline Done: 22 clips saved.
+INFO 2026-05-29 14:44:07,157 pipeline Processing video: https://youtu.be/kJTgA-aBwZA?si=3pLRs5uuf41bpAec
+INFO 2026-05-29 14:44:07,157 pipeline Downloading video from YouTube (ID: kJTgA-aBwZA). This may take a few minutes...
+INFO 2026-05-29 14:44:22,724 pipeline Download complete! Title: 'Wangden Sherpa & @Sushant_Ghimire  - Jun Na Heri [Official Video] ft. Roneeshma Shrestha'.
+INFO 2026-05-29 14:44:22,724 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 14:44:47,581 pipeline Processing video: https://youtu.be/2mjx95RGtxQ?si=yWggcqBAner5PUc-
+INFO 2026-05-29 14:44:47,581 pipeline Downloading video from YouTube (ID: 2mjx95RGtxQ). This may take a few minutes...
+INFO 2026-05-29 14:45:01,878 pipeline Download complete! Title: 'Kehar Sing Limbu - Sarara Sarara Official Music Video ft.Nimesh Thapa, Losina Shakya | Kehar& Lunga'.
+INFO 2026-05-29 14:45:01,880 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 14:45:26,492 pipeline Processing video: https://youtu.be/KLCuUFK1fSA?si=6DZ91zRaafbnE27K
+INFO 2026-05-29 14:45:26,492 pipeline Downloading video from YouTube (ID: KLCuUFK1fSA). This may take a few minutes...
+ERROR 2026-05-29 14:45:45,191 downloader Failed to download https://youtu.be/KLCuUFK1fSA?si=6DZ91zRaafbnE27K: [WinError 32] The process cannot access the file because it is being used by another process: 'media\\processing\\KLCuUFK1fSA.temp.mp4' -> 'media\\processing\\KLCuUFK1fSA.mp4'
+ERROR 2026-05-29 14:45:45,191 pipeline Pipeline failed for https://youtu.be/KLCuUFK1fSA?si=6DZ91zRaafbnE27K
+Traceback (most recent call last):
+  File "D:\video_system\apps\videos\services\pipeline.py", line 55, in process_next_pending_video
+    video_path, title = download_video(video.youtube_url, youtube_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\apps\videos\services\downloader.py", line 27, in download_video
+    info = ydl.extract_info(youtube_url, download=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1687, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1698, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1854, in __extract_info
+    return self.process_ie_result(ie_result, download, extra_info)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1913, in process_ie_result
+    ie_result = self.process_video_result(ie_result, download=download)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3096, in process_video_result
+    self.process_info(new_info)
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 189, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3622, in process_info
+    replace_info_dict(self.post_process(dl_filename, info_dict, files_to_move))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3808, in post_process
+    info = self.run_all_pps('post_process', info, additional_pps=info.get('__postprocessors'))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3790, in run_all_pps
+    info = self.run_pp(pp, info)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3768, in run_pp
+    files_to_delete, infodict = pp.run(infodict)
+                                ^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\postprocessor\common.py", line 23, in run
+    ret = func(self, info, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\postprocessor\common.py", line 128, in wrapper
+    return func(self, info)
+           ^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\postprocessor\ffmpeg.py", line 833, in run
+    os.rename(temp_filename, filename)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'media\\processing\\KLCuUFK1fSA.temp.mp4' -> 'media\\processing\\KLCuUFK1fSA.mp4'
+INFO 2026-05-29 14:45:49,163 pipeline Processing video: https://youtu.be/-Rzp19Fpmuc?si=IgZa5B5wozjP-uWT
+INFO 2026-05-29 14:45:49,163 pipeline Downloading video from YouTube (ID: -Rzp19Fpmuc). This may take a few minutes...
+INFO 2026-05-29 14:46:00,732 pipeline Download complete! Title: 'Budho Bhaiyo - The Firantee | Nepali Song | Official Music Video 2025'.
+INFO 2026-05-29 14:46:00,733 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 14:46:36,240 pipeline Scene detection complete! Found 20 valid clips.
+INFO 2026-05-29 14:46:36,259 pipeline Done: 20 clips saved.
+INFO 2026-05-29 14:46:52,661 pipeline Scene detection complete! Found 34 valid clips.
+INFO 2026-05-29 14:46:52,675 pipeline Done: 34 clips saved.
+INFO 2026-05-29 14:47:36,392 pipeline Scene detection complete! Found 23 valid clips.
+INFO 2026-05-29 14:47:36,408 pipeline Done: 23 clips saved.
+INFO 2026-05-29 15:10:44,509 pipeline Processing video: https://youtu.be/zsTjVCaOWw8?si=68kRjEzaXQnOX7B3
+INFO 2026-05-29 15:10:44,509 pipeline Downloading video from YouTube (ID: zsTjVCaOWw8). This may take a few minutes...
+INFO 2026-05-29 15:10:54,365 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 15:12:40,201 pipeline Scene detection complete! Found 47 valid clips.
+INFO 2026-05-29 15:12:40,214 pipeline Done: 47 clips saved.
+INFO 2026-05-29 15:13:08,025 pipeline Processing video: https://youtu.be/OwLvKrenonw?si=PscxIRtt2Nfqv2df
+INFO 2026-05-29 15:13:08,026 pipeline Downloading video from YouTube (ID: OwLvKrenonw). This may take a few minutes...
+INFO 2026-05-29 15:13:24,440 pipeline Download complete! Title: 'Udaayo Mann | BEHULI from MEGHAULI Nepali Movie Official Song | Swastima Khadka | Simran Khadka'.
+INFO 2026-05-29 15:13:24,440 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 15:14:58,347 pipeline Scene detection complete! Found 21 valid clips.
+INFO 2026-05-29 15:14:58,360 pipeline Done: 21 clips saved.
+INFO 2026-05-29 15:16:22,945 pipeline Processing video: https://youtu.be/CgVQkHQqNNI?si=7-wFciD5FfivowUk
+INFO 2026-05-29 15:16:22,945 pipeline Downloading video from YouTube (ID: CgVQkHQqNNI). This may take a few minutes...
+INFO 2026-05-29 15:16:49,026 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 15:18:59,380 pipeline Scene detection complete! Found 64 valid clips.
+INFO 2026-05-29 15:18:59,397 pipeline Done: 64 clips saved.
+INFO 2026-05-29 15:23:26,585 jobs APScheduler started.
+INFO 2026-05-29 15:28:26,577 pipeline No pending videos to process.
+INFO 2026-05-29 15:29:52,147 jobs APScheduler started.
+INFO 2026-05-29 15:34:52,141 pipeline No pending videos to process.
+INFO 2026-05-29 15:39:52,133 pipeline No pending videos to process.
+INFO 2026-05-29 15:42:18,687 pipeline Processing video: https://youtu.be/QBgd8CdmA_E?si=Cuk5rJ64NCOir4oU
+INFO 2026-05-29 15:42:18,687 pipeline Downloading video from YouTube (ID: QBgd8CdmA_E). This may take a few minutes...
+ERROR 2026-05-29 15:42:21,804 downloader Failed to download https://youtu.be/QBgd8CdmA_E?si=Cuk5rJ64NCOir4oU: ERROR: [youtube] QBgd8CdmA_E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+ERROR 2026-05-29 15:42:21,804 pipeline Pipeline failed for https://youtu.be/QBgd8CdmA_E?si=Cuk5rJ64NCOir4oU
+Traceback (most recent call last):
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1698, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1833, in __extract_info
+    ie_result = ie.extract(url)
+                ^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\extractor\common.py", line 765, in extract
+    ie_result = self._real_extract(url)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\extractor\youtube\_video.py", line 4061, in _real_extract
+    self.raise_no_formats(reason, expected=True)
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\extractor\common.py", line 1277, in raise_no_formats
+    raise ExtractorError(msg, expected=expected, video_id=video_id)
+yt_dlp.utils.ExtractorError: [youtube] QBgd8CdmA_E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\video_system\apps\videos\services\pipeline.py", line 55, in process_next_pending_video
+    video_path, title = download_video(video.youtube_url, youtube_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\apps\videos\services\downloader.py", line 30, in download_video
+    info = ydl.extract_info(youtube_url, download=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1687, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1716, in wrapper
+    self.report_error(str(e), e.format_traceback())
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1154, in report_error
+    self.trouble(f'{self._format_err("ERROR:", self.Styles.ERROR)} {message}', *args, **kwargs)
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1093, in trouble
+    raise DownloadError(message, exc_info)
+yt_dlp.utils.DownloadError: ERROR: [youtube] QBgd8CdmA_E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+INFO 2026-05-29 15:44:52,138 pipeline No pending videos to process.
+INFO 2026-05-29 15:45:54,208 jobs APScheduler started.
+INFO 2026-05-29 15:47:35,179 pipeline Processing video: https://youtu.be/I7ZyCCZub9g?si=QGlthoxPOM2_E-YW
+INFO 2026-05-29 15:47:35,180 pipeline Downloading video from YouTube (ID: I7ZyCCZub9g). This may take a few minutes...
+ERROR 2026-05-29 15:47:38,980 downloader Failed to download https://youtu.be/I7ZyCCZub9g?si=QGlthoxPOM2_E-YW: ERROR: ERROR: Could not copy Chrome cookie database. See  https://github.com/yt-dlp/yt-dlp/issues/7271  for more info
+ERROR 2026-05-29 15:47:38,981 pipeline Pipeline failed for https://youtu.be/I7ZyCCZub9g?si=QGlthoxPOM2_E-YW
+Traceback (most recent call last):
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\cookies.py", line 324, in _extract_chrome_cookies
+    cursor = _open_database_copy(cookie_database_path, tmpdir)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\cookies.py", line 1115, in _open_database_copy
+    shutil.copy(database_path, database_copy_path)
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python311\Lib\shutil.py", line 431, in copy
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python311\Lib\shutil.py", line 256, in copyfile
+    with open(src, 'rb') as fsrc:
+         ^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Asus\\AppData\\Local\\Google\\Chrome\\User Data\\Profile 1\\Network\\Cookies'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\cookies.py", line 99, in load_cookies
+    extract_cookies_from_browser(browser_name, profile, YDLLogger(ydl), keyring=keyring, container=container))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\cookies.py", line 122, in extract_cookies_from_browser
+    return _extract_chrome_cookies(browser_name, profile, keyring, logger)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\cookies.py", line 364, in _extract_chrome_cookies
+    logger.error(message)
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\utils\_utils.py", line 5691, in error
+    self._ydl.report_error(message, is_error=is_error)
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1154, in report_error
+    self.trouble(f'{self._format_err("ERROR:", self.Styles.ERROR)} {message}', *args, **kwargs)
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1093, in trouble
+    raise DownloadError(message, exc_info)
+yt_dlp.utils.DownloadError: ERROR: Could not copy Chrome cookie database. See  https://github.com/yt-dlp/yt-dlp/issues/7271  for more info
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 4182, in cookiejar
+    return load_cookies(
+           ^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\cookies.py", line 113, in load_cookies
+    raise CookieLoadError('failed to load cookies')
+yt_dlp.cookies.CookieLoadError: failed to load cookies
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\video_system\apps\videos\services\pipeline.py", line 55, in process_next_pending_video
+    video_path, title = download_video(video.youtube_url, youtube_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\apps\videos\services\downloader.py", line 31, in download_video
+    info = ydl.extract_info(youtube_url, download=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1687, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1698, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1833, in __extract_info
+    ie_result = ie.extract(url)
+                ^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\extractor\common.py", line 762, in extract
+    self.initialize()
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\extractor\common.py", line 671, in initialize
+    self._real_initialize()
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\extractor\youtube\_video.py", line 1933, in _real_initialize
+    super()._real_initialize()
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\extractor\youtube\_base.py", line 649, in _real_initialize
+    self._initialize_pref()
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\extractor\youtube\_base.py", line 632, in _initialize_pref
+    pref_cookie = self._youtube_cookies.get('PREF')
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\extractor\youtube\_base.py", line 726, in _youtube_cookies
+    return self._get_cookies('https://www.youtube.com')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\extractor\common.py", line 3776, in _get_cookies
+    return LenientSimpleCookie(self._downloader.cookiejar.get_cookie_header(url))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python311\Lib\functools.py", line 1001, in __get__
+    val = self.func(instance)
+          ^^^^^^^^^^^^^^^^^^^
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 4186, in cookiejar
+    self.report_error(str(cause), tb=''.join(traceback.format_exception(cause)))
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1154, in report_error
+    self.trouble(f'{self._format_err("ERROR:", self.Styles.ERROR)} {message}', *args, **kwargs)
+  File "D:\video_system\.venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1093, in trouble
+    raise DownloadError(message, exc_info)
+yt_dlp.utils.DownloadError: ERROR: ERROR: Could not copy Chrome cookie database. See  https://github.com/yt-dlp/yt-dlp/issues/7271  for more info
+INFO 2026-05-29 15:51:12,580 jobs APScheduler started.
+INFO 2026-05-29 15:52:08,288 pipeline Processing video: https://youtu.be/1Iyc2wNHpLs?si=WUCsWJvYwhYZXUnQ
+INFO 2026-05-29 15:52:08,288 pipeline Downloading video from YouTube (ID: 1Iyc2wNHpLs). This may take a few minutes...
+INFO 2026-05-29 15:52:46,307 pipeline Download complete! Title: 'Chari Ko Ghar Gudaima Bhaye (HD) - Nepali Movie HAMI TEEN BHAI Song || Rajesh Hamal, Rekha Thapa'.
+INFO 2026-05-29 15:52:46,307 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 15:54:56,830 pipeline Processing video: https://youtu.be/XVCf-FI3-kE?si=n3uXxsuHyggxshjZ
+INFO 2026-05-29 15:54:56,833 pipeline Downloading video from YouTube (ID: XVCf-FI3-kE). This may take a few minutes...
+INFO 2026-05-29 15:55:06,708 pipeline Scene detection complete! Found 46 valid clips.
+INFO 2026-05-29 15:55:06,730 pipeline Done: 46 clips saved.
+INFO 2026-05-29 15:55:11,536 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 15:55:42,648 pipeline Scene detection complete! Found 23 valid clips.
+INFO 2026-05-29 15:55:42,662 pipeline Done: 23 clips saved.
+INFO 2026-05-29 15:55:45,951 pipeline Processing video: https://youtu.be/EhLOksRnCU0?si=TZgxmsKDLw7CMZVZ
+INFO 2026-05-29 15:55:45,951 pipeline Downloading video from YouTube (ID: EhLOksRnCU0). This may take a few minutes...
+INFO 2026-05-29 15:56:10,833 pipeline Download complete! Title: 'Phool Pati Bhakera || Superhit Song || Nepali Movie BHAROSA Song || Shree Krishna, Dilip, Arunima'.
+INFO 2026-05-29 15:56:10,834 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 15:56:12,581 pipeline No pending videos to process.
+INFO 2026-05-29 15:57:28,035 pipeline Processing video: https://youtu.be/A0GOxBvHNNg?si=K9CfqGAJ315ICyWo
+INFO 2026-05-29 15:57:28,035 pipeline Downloading video from YouTube (ID: A0GOxBvHNNg). This may take a few minutes...
+INFO 2026-05-29 15:57:48,055 pipeline Processing video: https://youtu.be/90F3yetBUbo?si=QNSy647NAYBVFD0Z
+INFO 2026-05-29 15:57:48,055 pipeline Downloading video from YouTube (ID: 90F3yetBUbo). This may take a few minutes...
+INFO 2026-05-29 15:57:54,757 pipeline Scene detection complete! Found 24 valid clips.
+INFO 2026-05-29 15:57:54,766 pipeline Done: 24 clips saved.
+INFO 2026-05-29 15:57:58,137 pipeline Download complete! Title: 'Man Magan – Deepak Bajracharya | New Nepali Song | Official Music Video'.
+INFO 2026-05-29 15:57:58,137 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 15:58:15,739 pipeline Download complete! Title: 'Simple Simple Kanchhi Ko | ANDAJ Nepali Movie Official Song | Rekha Thapa, Jiban Luitel | Dipak'.
+INFO 2026-05-29 15:58:15,739 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 15:59:30,752 pipeline Processing video: https://youtu.be/eGPJjtvXAiM?si=o3xaQIQ95Nh2avXt
+INFO 2026-05-29 15:59:30,752 pipeline Downloading video from YouTube (ID: eGPJjtvXAiM). This may take a few minutes...
+INFO 2026-05-29 15:59:53,980 pipeline Download complete! Title: 'Kehi Kadam - Full Video Song | Nepali Movie BATO MUNIKO PHOOL 2 Song | Yash Kumar, Jaljala Pariyar'.
+INFO 2026-05-29 15:59:53,980 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 15:59:56,921 pipeline Scene detection complete! Found 19 valid clips.
+INFO 2026-05-29 15:59:56,943 pipeline Done: 19 clips saved.
+INFO 2026-05-29 16:00:23,400 pipeline Scene detection complete! Found 8 valid clips.
+INFO 2026-05-29 16:00:23,411 pipeline Done: 8 clips saved.
+INFO 2026-05-29 16:01:17,686 pipeline Scene detection complete! Found 18 valid clips.
+INFO 2026-05-29 16:01:17,698 pipeline Done: 18 clips saved.
+INFO 2026-05-29 16:01:36,773 pipeline Processing video: https://youtu.be/0DHzlmoixtM?si=L4qah35V9Dtn7sHH
+INFO 2026-05-29 16:01:36,773 pipeline Downloading video from YouTube (ID: 0DHzlmoixtM). This may take a few minutes...
+INFO 2026-05-29 16:01:40,617 pipeline Processing video: https://youtu.be/cCxjAMIB0-k?si=JIx-gx4Y9BvmLqVT
+INFO 2026-05-29 16:01:40,658 pipeline Downloading video from YouTube (ID: cCxjAMIB0-k). This may take a few minutes...
+INFO 2026-05-29 16:01:58,263 pipeline Processing video: https://youtu.be/5_PvN3RHFb8?si=lC__nt8WBxhzT1Es
+INFO 2026-05-29 16:01:58,263 pipeline Downloading video from YouTube (ID: 5_PvN3RHFb8). This may take a few minutes...
+INFO 2026-05-29 16:02:07,122 pipeline Download complete! Title: 'B-8EIGHT - Maichyang (Official Music Video) Prod by Roman Bajracharya'.
+INFO 2026-05-29 16:02:07,122 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:02:12,929 pipeline Download complete! Title: 'Parkhaima - Raju Lama (Mongolian Heart) | Official Video | Iconic Nepali Pop Song | Music Nepal'.
+INFO 2026-05-29 16:02:12,929 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:02:28,300 pipeline Download complete! Title: 'SARAK SARAK - D1 ft @Shadowgmusic-Thachani x NAMUNA x PIRTAM | Prod - @iczbeats OFFICIAL M/V'.
+INFO 2026-05-29 16:02:28,301 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:04:03,521 pipeline Scene detection complete! Found 20 valid clips.
+INFO 2026-05-29 16:04:03,538 pipeline Done: 20 clips saved.
+INFO 2026-05-29 16:04:12,828 pipeline Scene detection complete! Found 26 valid clips.
+INFO 2026-05-29 16:04:12,839 pipeline Done: 26 clips saved.
+INFO 2026-05-29 16:04:55,507 pipeline Scene detection complete! Found 14 valid clips.
+INFO 2026-05-29 16:04:55,516 pipeline Done: 14 clips saved.
+INFO 2026-05-29 16:07:53,349 pipeline Processing video: https://youtu.be/0JiF_mumapc?si=uK2p8JxZz2dECfM4
+INFO 2026-05-29 16:07:53,349 pipeline Downloading video from YouTube (ID: 0JiF_mumapc). This may take a few minutes...
+INFO 2026-05-29 16:08:06,133 pipeline Download complete! Title: 'MAHA JODI - WRONG NUMBER | Part 4 | Hari Bansha Acharya and Madan Krishna Shrestha'.
+INFO 2026-05-29 16:08:06,133 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:08:10,669 pipeline Scene detection complete! Found 29 valid clips.
+INFO 2026-05-29 16:08:10,679 pipeline Done: 29 clips saved.
+INFO 2026-05-29 16:09:10,084 pipeline Processing video: https://youtu.be/--5y8pfYLvQ?si=9mZwO4woAUPDVw4E
+INFO 2026-05-29 16:09:10,085 pipeline Downloading video from YouTube (ID: --5y8pfYLvQ). This may take a few minutes...
+INFO 2026-05-29 16:09:21,366 pipeline Download complete! Title: 'Julphi Mero | Bhanu Oli | Juna Prasai |  Lok Dohori'.
+INFO 2026-05-29 16:09:21,367 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:09:37,061 pipeline Scene detection complete! Found 45 valid clips.
+INFO 2026-05-29 16:09:37,080 pipeline Done: 45 clips saved.
+INFO 2026-05-29 16:09:48,535 pipeline Processing video: https://youtu.be/QYNV3MIgrvs?si=wyzQqx-Qat8DLD4I
+INFO 2026-05-29 16:09:48,535 pipeline Downloading video from YouTube (ID: QYNV3MIgrvs). This may take a few minutes...
+INFO 2026-05-29 16:10:01,376 pipeline Download complete! Title: 'Dhankutako - Bhanu Oli, Juna Prasai & Tundhi Raj Adhikari | Nepali Song'.
+INFO 2026-05-29 16:10:01,376 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:10:12,334 pipeline Processing video: https://youtu.be/IC_mZ-3HSDI?si=uvxn39lQcWyutOAL
+INFO 2026-05-29 16:10:12,334 pipeline Downloading video from YouTube (ID: IC_mZ-3HSDI). This may take a few minutes...
+INFO 2026-05-29 16:10:15,776 pipeline Scene detection complete! Found 53 valid clips.
+INFO 2026-05-29 16:10:15,790 pipeline Done: 53 clips saved.
+INFO 2026-05-29 16:10:24,272 pipeline Download complete! Title: 'New Maruni Song | Ghintang Ghintang Maruni - Bhanu Oli, Balaram Samal & Indira Rai'.
+INFO 2026-05-29 16:10:24,272 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:10:28,620 pipeline Scene detection complete! Found 47 valid clips.
+INFO 2026-05-29 16:10:28,633 pipeline Done: 47 clips saved.
+INFO 2026-05-29 16:10:37,416 pipeline Processing video: https://youtu.be/g0wJ5dw10Tg?si=6VIgOMa59ww-vDi1
+INFO 2026-05-29 16:10:37,417 pipeline Downloading video from YouTube (ID: g0wJ5dw10Tg). This may take a few minutes...
+INFO 2026-05-29 16:10:52,154 pipeline Download complete! Title: 'Joon Jhain Rup - Maya Laxmi Kunwar | Keki Adhikari | Nepali Song'.
+INFO 2026-05-29 16:10:52,154 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:10:55,401 pipeline Scene detection complete! Found 21 valid clips.
+INFO 2026-05-29 16:10:55,414 pipeline Done: 21 clips saved.
+INFO 2026-05-29 16:11:09,967 pipeline Processing video: https://youtu.be/nm0bdMrXWPc?si=u4mzOgOPUsPTLr0A
+INFO 2026-05-29 16:11:09,967 pipeline Downloading video from YouTube (ID: nm0bdMrXWPc). This may take a few minutes...
+INFO 2026-05-29 16:11:19,417 pipeline Download complete! Title: 'Sarama Sara - Bhanu Oli & Satyakala Rai | Album "LokMala" | Nepali Lok Dohori'.
+INFO 2026-05-29 16:11:19,417 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:11:26,645 pipeline Processing video: https://youtu.be/odg4cpoMTpc?si=O35WkYTTZ8tVdG19
+INFO 2026-05-29 16:11:26,645 pipeline Downloading video from YouTube (ID: odg4cpoMTpc). This may take a few minutes...
+INFO 2026-05-29 16:11:32,459 pipeline Scene detection complete! Found 22 valid clips.
+INFO 2026-05-29 16:11:32,470 pipeline Done: 22 clips saved.
+INFO 2026-05-29 16:11:40,699 pipeline Download complete! Title: 'Man Bhulyo - Bhanu Oli  | Nepali Song | Album LokMala'.
+INFO 2026-05-29 16:11:40,699 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:11:44,555 pipeline Scene detection complete! Found 26 valid clips.
+INFO 2026-05-29 16:11:44,565 pipeline Done: 26 clips saved.
+INFO 2026-05-29 16:11:51,673 pipeline Processing video: https://youtu.be/qrhROQGrNQE?si=1Ly6r1p-9kJYCUhx
+INFO 2026-05-29 16:11:51,673 pipeline Downloading video from YouTube (ID: qrhROQGrNQE). This may take a few minutes...
+INFO 2026-05-29 16:12:09,303 pipeline Processing video: https://youtu.be/w_xVNOYhoZU?si=SzASegvvp0jdvg72
+INFO 2026-05-29 16:12:09,303 pipeline Downloading video from YouTube (ID: w_xVNOYhoZU). This may take a few minutes...
+INFO 2026-05-29 16:12:10,605 pipeline Download complete! Title: 'Hijo Rati Sapanima | Kunti Moktan | Sumina Ghimire | Superhit Nepali Song | Music Nepal Official'.
+INFO 2026-05-29 16:12:10,605 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:12:31,293 pipeline Download complete! Title: 'Hare Shiva Ram - Bhagirath Chalaune & Bishnu Majhi | Ranjita Gurung | Nepali Song'.
+INFO 2026-05-29 16:12:31,293 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:12:33,463 pipeline Processing video: https://youtu.be/w_xVNOYhoZU?si=Zs0JjhQqd3ZwqinH
+INFO 2026-05-29 16:12:33,466 pipeline Downloading video from YouTube (ID: w_xVNOYhoZU). This may take a few minutes...
+INFO 2026-05-29 16:12:41,256 pipeline Download complete! Title: 'Hare Shiva Ram - Bhagirath Chalaune & Bishnu Majhi | Ranjita Gurung | Nepali Song'.
+INFO 2026-05-29 16:12:41,256 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:13:14,265 pipeline Processing video: https://youtu.be/zGF0ZjnUKDw?si=YYYny3KajFC9vl3u
+INFO 2026-05-29 16:13:14,266 pipeline Downloading video from YouTube (ID: zGF0ZjnUKDw). This may take a few minutes...
+INFO 2026-05-29 16:13:27,465 pipeline Download complete! Title: 'Rato Rani | Prashant Tamang | Nandita Kc | Nepali Song'.
+INFO 2026-05-29 16:13:27,466 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:13:40,142 pipeline Scene detection complete! Found 39 valid clips.
+INFO 2026-05-29 16:13:40,172 pipeline Done: 39 clips saved.
+INFO 2026-05-29 16:13:46,966 pipeline Scene detection complete! Found 18 valid clips.
+INFO 2026-05-29 16:13:46,985 pipeline Done: 18 clips saved.
+INFO 2026-05-29 16:14:22,937 pipeline Processing video: https://youtu.be/2Xevt1LB9f4?si=Iawqlic2R2CnQNEC
+INFO 2026-05-29 16:14:22,938 pipeline Downloading video from YouTube (ID: 2Xevt1LB9f4). This may take a few minutes...
+INFO 2026-05-29 16:14:26,647 pipeline Processing video: https://youtu.be/K4XhEER19Eg?si=YlTGNVGmBqMWjkqi
+INFO 2026-05-29 16:14:26,652 pipeline Downloading video from YouTube (ID: K4XhEER19Eg). This may take a few minutes...
+INFO 2026-05-29 16:14:38,971 pipeline Download complete! Title: 'Aaba Ta Chaini Jo - Radhika Hamal & Pasupati Sharma | Nepali Teej Song'.
+INFO 2026-05-29 16:14:38,973 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:14:45,402 pipeline Download complete! Title: 'Timilai Ma K Bhanu | Narayan Gopal | Jharana Bajracharya | Nepali Adhunik Song | Music Nepal'.
+INFO 2026-05-29 16:14:45,403 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:15:03,286 pipeline Scene detection complete! Found 20 valid clips.
+INFO 2026-05-29 16:15:03,314 pipeline Done: 20 clips saved.
+INFO 2026-05-29 16:15:38,221 pipeline Scene detection complete! Found 45 valid clips.
+INFO 2026-05-29 16:15:38,244 pipeline Done: 45 clips saved.
+INFO 2026-05-29 16:15:46,727 pipeline Scene detection complete! Found 45 valid clips.
+INFO 2026-05-29 16:15:46,746 pipeline Done: 45 clips saved.
+INFO 2026-05-29 16:15:52,836 pipeline Scene detection complete! Found 17 valid clips.
+INFO 2026-05-29 16:15:52,848 pipeline Done: 17 clips saved.
+INFO 2026-05-29 16:21:46,798 pipeline Processing video: https://youtu.be/f5hg8UDxVQc?si=6_eczXw0GDfH8bhr
+INFO 2026-05-29 16:21:46,798 pipeline Downloading video from YouTube (ID: f5hg8UDxVQc). This may take a few minutes...
+INFO 2026-05-29 16:22:06,178 pipeline Download complete! Title: 'Yo Mutu Timrai Ho - Muna Thapa Magar & Bimal Dangi | Nepali Song'.
+INFO 2026-05-29 16:22:06,179 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:22:10,140 pipeline Processing video: https://youtu.be/reKlZL4HpNs?si=eF2KoJCXoUfachLJ
+INFO 2026-05-29 16:22:10,141 pipeline Downloading video from YouTube (ID: reKlZL4HpNs). This may take a few minutes...
+INFO 2026-05-29 16:22:23,728 pipeline Download complete! Title: 'Anju Panta | Timile Parai Thane Pachhi | Nisha Adhikari | Nepali Song'.
+INFO 2026-05-29 16:22:23,728 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:22:35,993 pipeline Processing video: https://youtu.be/RvIg3LEYt8I?si=KgWnP16FcorYEibp
+INFO 2026-05-29 16:22:35,997 pipeline Downloading video from YouTube (ID: RvIg3LEYt8I). This may take a few minutes...
+INFO 2026-05-29 16:22:47,313 pipeline Download complete! Title: 'Yo Larke Joban - Khuman Adhikari & Bishnu Majhi | Samjhana Budhathoki & Shankar BC | Nepali Song'.
+INFO 2026-05-29 16:22:47,313 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:22:55,680 pipeline Processing video: https://youtu.be/h8Fe6ay2hRg?si=iSq37eAfMpjXQd5b
+INFO 2026-05-29 16:22:55,681 pipeline Downloading video from YouTube (ID: h8Fe6ay2hRg). This may take a few minutes...
+INFO 2026-05-29 16:23:07,107 pipeline Scene detection complete! Found 41 valid clips.
+INFO 2026-05-29 16:23:07,129 pipeline Done: 41 clips saved.
+INFO 2026-05-29 16:23:14,574 pipeline Download complete! Title: 'Marchhu Ma Jalaunu | Bishnu Majhi & Khuman Adhikari | Nepali Lok Dohori'.
+INFO 2026-05-29 16:23:14,574 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:23:48,102 pipeline Processing video: https://youtu.be/dSjP6RvrgBQ?si=OCjY-C78nIkmtRa_
+INFO 2026-05-29 16:23:48,104 pipeline Downloading video from YouTube (ID: dSjP6RvrgBQ). This may take a few minutes...
+INFO 2026-05-29 16:23:51,521 pipeline Scene detection complete! Found 66 valid clips.
+INFO 2026-05-29 16:23:51,549 pipeline Done: 66 clips saved.
+INFO 2026-05-29 16:24:04,419 pipeline Download complete! Title: 'Chham Chham - Mingma Sherpa | Nepali Superhit Song'.
+INFO 2026-05-29 16:24:04,420 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:24:29,709 pipeline Scene detection complete! Found 36 valid clips.
+INFO 2026-05-29 16:24:29,728 pipeline Done: 36 clips saved.
+INFO 2026-05-29 16:24:55,278 pipeline Scene detection complete! Found 21 valid clips.
+INFO 2026-05-29 16:24:55,293 pipeline Done: 21 clips saved.
+INFO 2026-05-29 16:25:04,350 pipeline Scene detection complete! Found 73 valid clips.
+INFO 2026-05-29 16:25:04,363 pipeline Done: 73 clips saved.
+INFO 2026-05-29 16:26:30,680 pipeline Processing video: https://youtu.be/aj1blWvBwng?si=XdAa6W2NW45FzWGv
+INFO 2026-05-29 16:26:30,681 pipeline Downloading video from YouTube (ID: aj1blWvBwng). This may take a few minutes...
+INFO 2026-05-29 16:26:41,495 pipeline Download complete! Title: 'Jane Mayalu - Babu Bogati | Nepali Song'.
+INFO 2026-05-29 16:26:41,495 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:26:44,621 pipeline Scene detection complete! Found 24 valid clips.
+INFO 2026-05-29 16:26:44,633 pipeline Done: 24 clips saved.
+INFO 2026-05-29 16:26:50,019 pipeline Processing video: https://youtu.be/ipZ6hQj-eNU?si=V7vGBTmEpDoQnfz9
+INFO 2026-05-29 16:26:50,019 pipeline Downloading video from YouTube (ID: ipZ6hQj-eNU). This may take a few minutes...
+INFO 2026-05-29 16:26:58,715 pipeline Download complete! Title: 'Bihanima - Sunil Bardewa | Nepali Superhit Song'.
+INFO 2026-05-29 16:26:58,715 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:27:06,222 pipeline Scene detection complete! Found 27 valid clips.
+INFO 2026-05-29 16:27:06,233 pipeline Done: 27 clips saved.
+INFO 2026-05-29 16:27:40,345 pipeline Processing video: https://youtu.be/jWsCos4vJ2Q?si=XtA1tDq3TZyBYLyA
+INFO 2026-05-29 16:27:40,345 pipeline Downloading video from YouTube (ID: jWsCos4vJ2Q). This may take a few minutes...
+INFO 2026-05-29 16:27:49,098 pipeline Processing video: https://youtu.be/KKc9TBzeCyo?si=VUI0IbN8SWMj3llN
+INFO 2026-05-29 16:27:49,098 pipeline Downloading video from YouTube (ID: KKc9TBzeCyo). This may take a few minutes...
+INFO 2026-05-29 16:27:51,856 pipeline Download complete! Title: 'Yo Sansar Ko Rit - Ramji Khand and Muna Thapa Magar | Dhiren Shakya & Samjhana Budhathoki'.
+INFO 2026-05-29 16:27:51,856 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:28:05,748 pipeline Scene detection complete! Found 72 valid clips.
+INFO 2026-05-29 16:28:05,770 pipeline Done: 72 clips saved.
+INFO 2026-05-29 16:28:05,934 pipeline Download complete! Title: 'Dilip Rayamajhi Nepali Teej Song | Unako Lagi Brat Baseko | Sunita Dulall & Khuman Adhikari'.
+INFO 2026-05-29 16:28:05,934 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:28:11,443 pipeline Processing video: https://youtu.be/7vXyX1p2QXQ?si=faAB6kog4PygPrs9
+INFO 2026-05-29 16:28:11,447 pipeline Downloading video from YouTube (ID: 7vXyX1p2QXQ). This may take a few minutes...
+INFO 2026-05-29 16:28:21,070 pipeline Scene detection complete! Found 92 valid clips.
+INFO 2026-05-29 16:28:21,107 pipeline Done: 92 clips saved.
+INFO 2026-05-29 16:28:33,219 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:30:17,766 pipeline Scene detection complete! Found 87 valid clips.
+INFO 2026-05-29 16:30:17,780 pipeline Done: 87 clips saved.
+INFO 2026-05-29 16:50:09,463 pipeline Processing video: https://youtu.be/iXJVpjJSchk?si=p6CIr7zTQY6DKW7B
+INFO 2026-05-29 16:50:09,463 pipeline Downloading video from YouTube (ID: iXJVpjJSchk). This may take a few minutes...
+INFO 2026-05-29 16:50:25,642 pipeline Download complete! Title: 'Kauda - Sangita Thapa & Milan Thapa | Nepali Song'.
+INFO 2026-05-29 16:50:25,643 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:50:33,766 pipeline Scene detection complete! Found 71 valid clips.
+INFO 2026-05-29 16:50:33,787 pipeline Done: 71 clips saved.
+INFO 2026-05-29 16:50:35,040 pipeline Processing video: https://youtu.be/4v_fXb-MnhY?si=XvLWm6tqpv9s-9PP
+INFO 2026-05-29 16:50:35,041 pipeline Downloading video from YouTube (ID: 4v_fXb-MnhY). This may take a few minutes...
+INFO 2026-05-29 16:50:55,026 pipeline Download complete! Title: 'New Nepali Lok Dohori | Timi Sagar Tara - Khuman Adhikari & Bishnu Majhi'.
+INFO 2026-05-29 16:50:55,026 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:50:59,984 pipeline Processing video: https://youtu.be/gWY2UwKPZr8?si=br_TIySWtg663mXI
+INFO 2026-05-29 16:50:59,984 pipeline Downloading video from YouTube (ID: gWY2UwKPZr8). This may take a few minutes...
+INFO 2026-05-29 16:51:09,922 pipeline Download complete! Title: 'Basantama Phool Fulyo - M.B.B.Shah ko "Usaiko Lagi 1"'.
+INFO 2026-05-29 16:51:09,922 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:51:21,408 pipeline Scene detection complete! Found 5 valid clips.
+INFO 2026-05-29 16:51:21,420 pipeline Done: 5 clips saved.
+INFO 2026-05-29 16:52:00,364 pipeline Processing video: https://youtu.be/3QtG-NCdBy4?si=BqZXA3df6rDt9lq_
+INFO 2026-05-29 16:52:00,364 pipeline Downloading video from YouTube (ID: 3QtG-NCdBy4). This may take a few minutes...
+INFO 2026-05-29 16:52:17,604 pipeline Download complete! Title: 'Ke Garera Din - Khuman Adhikari/Gyanbir Saaru Maghar/Devi Gharti | Nepali Lok Dohori'.
+INFO 2026-05-29 16:52:17,607 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:52:24,101 pipeline Processing video: https://youtu.be/obFkwV5yxO4?si=vXI8k2eHHTbUfgte
+INFO 2026-05-29 16:52:24,102 pipeline Downloading video from YouTube (ID: obFkwV5yxO4). This may take a few minutes...
+INFO 2026-05-29 16:52:30,313 pipeline Scene detection complete! Found 89 valid clips.
+INFO 2026-05-29 16:52:30,350 pipeline Done: 89 clips saved.
+INFO 2026-05-29 16:52:39,984 pipeline Download complete! Title: 'Antim Chotima - Khuman Adhikari & Bishnu Majhi | Nepali Lok Dohori Song'.
+INFO 2026-05-29 16:52:39,984 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:52:50,208 pipeline Scene detection complete! Found 52 valid clips.
+INFO 2026-05-29 16:52:50,222 pipeline Done: 52 clips saved.
+INFO 2026-05-29 16:52:51,642 pipeline Scene detection complete! Found 38 valid clips.
+INFO 2026-05-29 16:52:51,655 pipeline Done: 38 clips saved.
+INFO 2026-05-29 16:53:06,078 pipeline Processing video: https://youtu.be/ueuZE3Rdbuw?si=MIlxB_AvUqNGxXMb
+INFO 2026-05-29 16:53:06,078 pipeline Downloading video from YouTube (ID: ueuZE3Rdbuw). This may take a few minutes...
+INFO 2026-05-29 16:53:14,284 pipeline Download complete! Title: 'Akashama Tirmire - Lata Mangeshkar | M B B Shah | Nepali Song Music Video'.
+INFO 2026-05-29 16:53:14,284 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:53:20,426 pipeline Scene detection complete! Found 7 valid clips.
+INFO 2026-05-29 16:53:20,444 pipeline Done: 7 clips saved.
+INFO 2026-05-29 16:53:57,324 pipeline Processing video: https://youtu.be/c5bDz1fHVgc?si=7YWmFnJp2s6wrtkg
+INFO 2026-05-29 16:53:57,324 pipeline Downloading video from YouTube (ID: c5bDz1fHVgc). This may take a few minutes...
+INFO 2026-05-29 16:54:05,135 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:54:11,409 pipeline Scene detection complete! Found 4 valid clips.
+INFO 2026-05-29 16:54:11,419 pipeline Done: 4 clips saved.
+INFO 2026-05-29 16:54:22,894 pipeline Processing video: https://youtu.be/taeE9_EQGwY?si=wSZOeSZG2rrZAYp4
+INFO 2026-05-29 16:54:22,894 pipeline Downloading video from YouTube (ID: taeE9_EQGwY). This may take a few minutes...
+INFO 2026-05-29 16:54:35,533 pipeline Download complete! Title: 'Kahile Timro Pachhauri Ma | Udit Narayan | Alok Shree | Usha Khadgi | Superhit Song | Music Nepal'.
+INFO 2026-05-29 16:54:35,533 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:55:22,713 pipeline Processing video: https://youtu.be/xQIPSRewSLM?si=1v5zrk_6KvZiTBz-
+INFO 2026-05-29 16:55:22,713 pipeline Downloading video from YouTube (ID: xQIPSRewSLM). This may take a few minutes...
+INFO 2026-05-29 16:55:31,969 pipeline Scene detection complete! Found 32 valid clips.
+INFO 2026-05-29 16:55:31,994 pipeline Done: 32 clips saved.
+INFO 2026-05-29 16:55:35,935 pipeline Download complete! Title: 'Dherai Choti Mare Ma Ta - Shiva Pariyar | Nepali Superhit Adhunik Song'.
+INFO 2026-05-29 16:55:35,935 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:56:04,675 pipeline Processing video: https://youtu.be/4dQx_GK0voI?si=TrNbDlpJHWRovAUL
+INFO 2026-05-29 16:56:04,675 pipeline Downloading video from YouTube (ID: 4dQx_GK0voI). This may take a few minutes...
+INFO 2026-05-29 16:56:14,885 pipeline Download complete! Title: 'Dherai Maya Dida Raichan - Swaroop Raj Acharya | Bhuwan KC & Priya Rijal | Nepali Adhunik Song'.
+INFO 2026-05-29 16:56:14,885 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:56:24,726 pipeline Scene detection complete! Found 11 valid clips.
+INFO 2026-05-29 16:56:24,738 pipeline Done: 11 clips saved.
+INFO 2026-05-29 16:56:27,604 pipeline Processing video: https://youtu.be/QFGkT0jdI7U?si=YEYbFCT1yDV3SEFA
+INFO 2026-05-29 16:56:27,605 pipeline Downloading video from YouTube (ID: QFGkT0jdI7U). This may take a few minutes...
+INFO 2026-05-29 16:56:34,680 pipeline Scene detection complete! Found 27 valid clips.
+INFO 2026-05-29 16:56:34,692 pipeline Done: 27 clips saved.
+INFO 2026-05-29 16:56:39,422 pipeline Download complete! Title: 'Sayau Juni - Jagdish Samal & Rajina Rimal | Sushil Chhetri & Hema Shrestha | Nepali Song'.
+INFO 2026-05-29 16:56:39,422 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:56:47,647 pipeline Scene detection complete! Found 41 valid clips.
+INFO 2026-05-29 16:56:47,661 pipeline Done: 41 clips saved.
+INFO 2026-05-29 16:56:54,104 pipeline Processing video: https://youtu.be/al5lbGQicQU?si=YunvDZbx3Ygn-SwI
+INFO 2026-05-29 16:56:54,104 pipeline Downloading video from YouTube (ID: al5lbGQicQU). This may take a few minutes...
+INFO 2026-05-29 16:57:33,238 pipeline Download complete! Title: 'Aba Ta Bihe Garau - Khuman Adhikari & Bima Kumari Dura | Nepali Lok Panchebaja'.
+INFO 2026-05-29 16:57:33,239 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:59:23,322 pipeline Processing video: https://youtu.be/BLw34i_m2Us?si=PNsQcX_GM5vqssDh
+INFO 2026-05-29 16:59:23,322 pipeline Downloading video from YouTube (ID: BLw34i_m2Us). This may take a few minutes...
+INFO 2026-05-29 16:59:40,748 pipeline Download complete! Title: 'Pashupati Sharma & Muna Thapa Nepali Lok Dohori | Bhanthe Maile Je Dekhana Naparos'.
+INFO 2026-05-29 16:59:40,748 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 16:59:52,992 pipeline Scene detection complete! Found 71 valid clips.
+INFO 2026-05-29 16:59:53,012 pipeline Done: 71 clips saved.
+INFO 2026-05-29 17:00:34,164 pipeline Processing video: https://youtu.be/k7gaU4x799o?si=a07ofZ8WHVlvYqXJ
+INFO 2026-05-29 17:00:34,164 pipeline Downloading video from YouTube (ID: k7gaU4x799o). This may take a few minutes...
+INFO 2026-05-29 17:00:37,319 pipeline Processing video: https://youtu.be/DleDyvALYvk?si=BBYIQ4mqk_aBLMV5
+INFO 2026-05-29 17:00:37,319 pipeline Downloading video from YouTube (ID: DleDyvALYvk). This may take a few minutes...
+INFO 2026-05-29 17:00:49,430 pipeline Download complete! Title: 'Chalekai Rit - Khuman Adhikari & Devi Gharti | Nepali Song'.
+INFO 2026-05-29 17:00:49,431 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 17:00:58,387 pipeline Scene detection complete! Found 42 valid clips.
+INFO 2026-05-29 17:00:58,401 pipeline Done: 42 clips saved.
+INFO 2026-05-29 17:01:03,460 pipeline Download complete! Title: 'Nepali Lok Dohori | Timi Matra Mero Chahana - Khuman Adhikari & Devi Gharti'.
+INFO 2026-05-29 17:01:03,460 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 17:01:11,880 pipeline Scene detection complete! Found 65 valid clips.
+INFO 2026-05-29 17:01:11,895 pipeline Done: 65 clips saved.
+INFO 2026-05-29 17:01:23,380 pipeline Scene detection complete! Found 233 valid clips.
+INFO 2026-05-29 17:01:23,413 pipeline Done: 233 clips saved.
+INFO 2026-05-29 17:08:37,228 pipeline Processing video: https://youtu.be/Hnpb8qwaRKA?si=_XNDGb9c_euil1ju
+INFO 2026-05-29 17:08:37,228 pipeline Downloading video from YouTube (ID: Hnpb8qwaRKA). This may take a few minutes...
+INFO 2026-05-29 17:08:49,957 pipeline Download complete! Title: 'Nepali Lok Dohori Song | Dherai Maya | Bishnu Majhi, Khuman Adhikari & Cholendra Paudel'.
+INFO 2026-05-29 17:08:49,958 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 17:09:00,130 pipeline Processing video: https://youtu.be/Io9iVz9Xdzg?si=gTkK3hZutr4DG4UJ
+INFO 2026-05-29 17:09:00,130 pipeline Downloading video from YouTube (ID: Io9iVz9Xdzg). This may take a few minutes...
+INFO 2026-05-29 17:09:06,684 pipeline Scene detection complete! Found 73 valid clips.
+INFO 2026-05-29 17:09:06,699 pipeline Done: 73 clips saved.
+INFO 2026-05-29 17:09:23,009 pipeline Download complete! Title: 'New Nepali Lok Dohori | Ghaite Bagh Hu Ma - Raju Pariyar'.
+INFO 2026-05-29 17:09:23,009 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 17:09:42,566 pipeline Processing video: https://youtu.be/7OeuACZr3Y8?si=feiJRqjuPuX1MO_N
+INFO 2026-05-29 17:09:42,566 pipeline Downloading video from YouTube (ID: 7OeuACZr3Y8). This may take a few minutes...
+INFO 2026-05-29 17:09:57,355 pipeline Download complete! Title: 'Laxmi Prasad Devkota | Kun Mandir Ma |  Ram Krishna Dhakal | Yadav Kharel | Chandra Raj Sharma'.
+INFO 2026-05-29 17:09:57,355 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 17:10:01,574 pipeline Scene detection complete! Found 25 valid clips.
+INFO 2026-05-29 17:10:01,590 pipeline Done: 25 clips saved.
+INFO 2026-05-29 17:10:13,735 pipeline Processing video: https://youtu.be/m_TAAhUMbgk?si=hGHiKYkP2QGPNI1L
+INFO 2026-05-29 17:10:13,736 pipeline Downloading video from YouTube (ID: m_TAAhUMbgk). This may take a few minutes...
+INFO 2026-05-29 17:10:23,607 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 17:10:25,850 pipeline Scene detection complete! Found 11 valid clips.
+INFO 2026-05-29 17:10:25,862 pipeline Done: 11 clips saved.
+INFO 2026-05-29 17:10:45,635 pipeline Processing video: https://youtu.be/mi_NnRPpqs8?si=mAspNSufO7v8NZ7Q
+INFO 2026-05-29 17:10:45,635 pipeline Downloading video from YouTube (ID: mi_NnRPpqs8). This may take a few minutes...
+INFO 2026-05-29 17:10:48,609 pipeline Scene detection complete! Found 37 valid clips.
+INFO 2026-05-29 17:10:48,625 pipeline Done: 37 clips saved.
+INFO 2026-05-29 17:11:00,116 pipeline Download complete! Title: 'Maile Timilai | Anju Panta | Nepali Adhunik Song | Anju Panta Song |'.
+INFO 2026-05-29 17:11:00,116 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-05-29 17:11:52,707 pipeline Scene detection complete! Found 38 valid clips.
+INFO 2026-05-29 17:11:52,720 pipeline Done: 38 clips saved.
+INFO 2026-05-29 21:51:02,630 jobs APScheduler started.
+INFO 2026-05-29 21:56:02,634 pipeline No pending videos to process.
+INFO 2026-05-29 22:01:02,613 pipeline No pending videos to process.
+INFO 2026-05-29 22:06:02,623 pipeline No pending videos to process.
+INFO 2026-05-29 22:11:02,623 pipeline No pending videos to process.
+INFO 2026-05-29 22:16:02,623 pipeline No pending videos to process.
+INFO 2026-05-29 22:21:02,622 pipeline No pending videos to process.
+INFO 2026-05-29 22:26:02,624 pipeline No pending videos to process.
+INFO 2026-05-29 22:31:02,615 pipeline No pending videos to process.
+INFO 2026-05-30 00:18:40,573 jobs APScheduler started.
+INFO 2026-05-30 00:18:58,023 jobs APScheduler started.
+INFO 2026-05-30 00:23:58,017 pipeline No pending videos to process.
+INFO 2026-05-30 13:37:15,838 jobs APScheduler started.
+INFO 2026-05-30 13:37:28,205 jobs APScheduler started.
+INFO 2026-05-30 13:42:28,190 pipeline No pending videos to process.
+INFO 2026-05-30 13:47:28,190 pipeline No pending videos to process.
+INFO 2026-05-30 13:52:28,193 pipeline No pending videos to process.
+INFO 2026-05-30 13:57:28,188 pipeline No pending videos to process.
+INFO 2026-05-30 14:02:28,194 pipeline No pending videos to process.
+INFO 2026-05-30 14:07:28,193 pipeline No pending videos to process.
+INFO 2026-05-30 14:12:28,191 pipeline No pending videos to process.
+INFO 2026-05-30 14:17:28,192 pipeline No pending videos to process.
+INFO 2026-06-01 11:21:54,780 jobs APScheduler started.
+INFO 2026-06-01 11:26:54,768 pipeline No pending videos to process.
+INFO 2026-06-01 11:31:54,772 pipeline No pending videos to process.
+INFO 2026-06-01 11:36:54,771 pipeline No pending videos to process.
+INFO 2026-06-01 11:41:54,773 pipeline No pending videos to process.
+INFO 2026-06-01 11:46:54,785 pipeline No pending videos to process.
+INFO 2026-06-02 13:06:59,691 jobs APScheduler started.
+INFO 2026-06-02 13:09:40,898 jobs APScheduler started.
+INFO 2026-06-02 13:14:40,896 pipeline No pending videos to process.
+INFO 2026-06-02 15:41:13,612 pipeline Processing video: https://youtu.be/_xVvyUmq0CI?si=rjvcJYdH9GylTPGt
+INFO 2026-06-02 15:41:13,612 pipeline Downloading video from YouTube (ID: _xVvyUmq0CI). This may take a few minutes...
+INFO 2026-06-02 15:41:25,722 pipeline Download complete! Title: 'Lagchha Mana Herirahu - Ananda Karki | Rekha Thapa | Music Nepal Official'.
+INFO 2026-06-02 15:41:25,722 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 15:42:23,872 pipeline Scene detection complete! Found 4 valid clips.
+INFO 2026-06-02 15:42:23,879 pipeline Done: 4 clips saved.
+INFO 2026-06-02 15:56:28,566 pipeline Processing video: https://youtu.be/BJYsGc5X0Ak?si=wZJsURA-8P7ovqoY
+INFO 2026-06-02 15:56:28,566 pipeline Downloading video from YouTube (ID: BJYsGc5X0Ak). This may take a few minutes...
+INFO 2026-06-02 15:56:37,359 pipeline Download complete! Title: 'Narendra Pyasi's Nepali Song | Timi Binako Jeevan | Bhuwan Kc | Jharna Thapa | Nepali Adhunik Song'.
+INFO 2026-06-02 15:56:37,360 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 15:57:31,625 pipeline Scene detection complete! Found 37 valid clips.
+INFO 2026-06-02 15:57:31,640 pipeline Done: 37 clips saved.
+INFO 2026-06-02 15:57:41,315 pipeline Processing video: https://youtu.be/yxLy-mq25YU?si=wlCF47rERbE5T09Y
+INFO 2026-06-02 15:57:41,315 pipeline Downloading video from YouTube (ID: yxLy-mq25YU). This may take a few minutes...
+INFO 2026-06-02 15:57:48,032 pipeline Download complete! Title: 'Chhati Ma Haat Rakhera - Shiva Pariyar | Usha, Raj Ballav & Richa | Nepali Song'.
+INFO 2026-06-02 15:57:48,032 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 15:57:56,926 pipeline Scene detection complete! Found 46 valid clips.
+INFO 2026-06-02 15:57:56,939 pipeline Done: 46 clips saved.
+INFO 2026-06-02 15:58:05,969 pipeline Processing video: https://youtu.be/u8hzujzSILQ?si=vKjzYOZxv6sK7uWv
+INFO 2026-06-02 15:58:05,969 pipeline Downloading video from YouTube (ID: u8hzujzSILQ). This may take a few minutes...
+INFO 2026-06-02 15:58:15,010 pipeline Download complete! Title: 'Kina Aauchha Timro Yaad - Jagdish Samal Ft. Kristina Gurung'.
+INFO 2026-06-02 15:58:15,011 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 15:58:25,084 pipeline Processing video: https://youtu.be/K_QVescZ-wI?si=KHPChWvwDqapa-vh
+INFO 2026-06-02 15:58:25,084 pipeline Downloading video from YouTube (ID: K_QVescZ-wI). This may take a few minutes...
+INFO 2026-06-02 15:58:33,398 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 15:59:16,387 pipeline Scene detection complete! Found 38 valid clips.
+INFO 2026-06-02 15:59:16,412 pipeline Done: 38 clips saved.
+INFO 2026-06-02 15:59:33,397 pipeline Scene detection complete! Found 28 valid clips.
+INFO 2026-06-02 15:59:33,408 pipeline Done: 28 clips saved.
+INFO 2026-06-02 16:00:33,448 pipeline Processing video: https://youtu.be/sqev82B_kxA?si=ArSTWZPaCywT8nSo
+INFO 2026-06-02 16:00:33,448 pipeline Downloading video from YouTube (ID: sqev82B_kxA). This may take a few minutes...
+INFO 2026-06-02 16:00:41,677 pipeline Download complete! Title: 'Aaja Bhetna Aaudina Hai Kalu - Ramila Neupane & Khuman Adhikari | Nepali Lok Dohori Song'.
+INFO 2026-06-02 16:00:41,677 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 16:00:46,411 pipeline Scene detection complete! Found 29 valid clips.
+INFO 2026-06-02 16:00:46,423 pipeline Done: 29 clips saved.
+INFO 2026-06-02 16:00:55,322 pipeline Processing video: https://youtu.be/1nBYUNPCCBw?si=E4uV2oi1mbC9F6q4
+INFO 2026-06-02 16:00:55,322 pipeline Downloading video from YouTube (ID: 1nBYUNPCCBw). This may take a few minutes...
+INFO 2026-06-02 16:01:03,411 pipeline Download complete! Title: 'Dherai Maya Garchhu - Bishnu Majhi & Ramji Khand | Nepali Lok Dohori Song'.
+INFO 2026-06-02 16:01:03,411 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 16:01:12,984 pipeline Processing video: https://youtu.be/5M_5AnWZhSs?si=CeIcStRJ6uddEPkH
+INFO 2026-06-02 16:01:12,984 pipeline Downloading video from YouTube (ID: 5M_5AnWZhSs). This may take a few minutes...
+INFO 2026-06-02 16:01:23,974 pipeline Download complete! Title: 'New Nepali Song | Maile K Biraye - Anju Panta | Keki Adhikari'.
+INFO 2026-06-02 16:01:23,974 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 16:01:39,174 pipeline Processing video: https://youtu.be/i35z_rwGjv8?si=otR4VxR2mpdwN8jZ
+INFO 2026-06-02 16:01:39,175 pipeline Downloading video from YouTube (ID: i35z_rwGjv8). This may take a few minutes...
+INFO 2026-06-02 16:01:48,024 pipeline Download complete! Title: 'Choli Dhakale - Khuman Adhikari & Devi Gharti | Saujanya Subba & Shankar BC | New Lok Dohori Song'.
+INFO 2026-06-02 16:01:48,024 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 16:01:54,809 pipeline Processing video: https://youtu.be/LwUPV9QJR_c?si=BLCqlVQT-CB6xqhN
+INFO 2026-06-02 16:01:54,809 pipeline Downloading video from YouTube (ID: LwUPV9QJR_c). This may take a few minutes...
+INFO 2026-06-02 16:02:09,124 pipeline Scene detection complete! Found 26 valid clips.
+INFO 2026-06-02 16:02:09,152 pipeline Done: 26 clips saved.
+INFO 2026-06-02 16:02:09,524 pipeline Download complete! Title: 'Jimbal Baa Ko Aaganima - Kulendra B.K & Devi Gharti | Nepali Song'.
+INFO 2026-06-02 16:02:09,524 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 16:02:22,703 pipeline Processing video: https://youtu.be/iR6EAf-xqro?si=kplcQBH8uPE4solJ
+INFO 2026-06-02 16:02:22,703 pipeline Downloading video from YouTube (ID: iR6EAf-xqro). This may take a few minutes...
+INFO 2026-06-02 16:02:37,034 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 16:02:37,817 pipeline Scene detection complete! Found 46 valid clips.
+INFO 2026-06-02 16:02:37,854 pipeline Done: 46 clips saved.
+INFO 2026-06-02 16:03:03,760 pipeline Scene detection complete! Found 39 valid clips.
+INFO 2026-06-02 16:03:03,782 pipeline Done: 39 clips saved.
+INFO 2026-06-02 16:03:55,022 pipeline Scene detection complete! Found 25 valid clips.
+INFO 2026-06-02 16:03:55,040 pipeline Done: 25 clips saved.
+INFO 2026-06-02 16:04:32,225 pipeline Scene detection complete! Found 37 valid clips.
+INFO 2026-06-02 16:04:32,238 pipeline Done: 37 clips saved.
+INFO 2026-06-02 16:15:18,365 pipeline Processing video: https://youtu.be/sgNY6S-gSgA?si=phv-ey5cynYOb8su
+INFO 2026-06-02 16:15:18,365 pipeline Downloading video from YouTube (ID: sgNY6S-gSgA). This may take a few minutes...
+INFO 2026-06-02 16:16:08,768 pipeline Starting scene detection (PySceneDetect). This step is CPU intensive and takes time...
+INFO 2026-06-02 16:25:28,299 pipeline Scene detection complete! Found 210 valid clips.
+INFO 2026-06-02 16:25:28,337 pipeline Done: 210 clips saved.
+INFO 2026-06-03 21:45:10,220 jobs APScheduler started.
+INFO 2026-06-03 21:50:10,220 pipeline No pending videos to process.
+INFO 2026-06-04 17:34:06,185 jobs APScheduler started.
+INFO 2026-06-04 17:39:06,152 pipeline No pending videos to process.
+INFO 2026-06-04 21:19:29,298 jobs APScheduler started.
+INFO 2026-06-04 21:24:29,283 pipeline No pending videos to process.
+INFO 2026-06-04 21:29:29,289 pipeline No pending videos to process.
+INFO 2026-06-04 21:34:29,289 pipeline No pending videos to process.
+INFO 2026-06-04 21:39:29,285 pipeline No pending videos to process.
+INFO 2026-06-04 21:45:32,716 jobs APScheduler started.
+INFO 2026-06-04 21:50:32,724 pipeline No pending videos to process.
+INFO 2026-06-04 21:55:32,700 pipeline No pending videos to process.
+INFO 2026-06-04 22:00:32,692 pipeline No pending videos to process.
+INFO 2026-06-04 22:05:32,697 pipeline No pending videos to process.
+INFO 2026-06-04 22:10:32,696 pipeline No pending videos to process.
+INFO 2026-06-04 22:15:32,716 pipeline No pending videos to process.
+INFO 2026-06-04 22:20:32,708 pipeline No pending videos to process.
+INFO 2026-06-04 22:25:32,711 pipeline No pending videos to process.
+INFO 2026-06-04 22:30:32,696 pipeline No pending videos to process.
+INFO 2026-06-04 22:35:32,705 pipeline No pending videos to process.

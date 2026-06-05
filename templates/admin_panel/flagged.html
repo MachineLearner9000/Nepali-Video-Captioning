@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+
+{% block title %}Flagged Tasks{% endblock %}
+
+{% block content %}
+<div style="max-width: 1000px;">
+    <h1>Flagged & Skipped Tasks</h1>
+
+    <form method="post" action="{% url 'admin_panel:bulk_delete_tasks' %}">
+        {% csrf_token %}
+
+        <button type="submit" class="delete-btn" style="
+                margin-bottom: 1rem;
+                background: #e74c3c;
+                color: white;
+                border: none;
+                padding: 0.5rem 1rem;
+                border-radius: 4px;
+            ">
+            Delete Selected
+        </button>
+
+        <table style="
+                width: 100%;
+                background: white;
+                border-collapse: collapse;
+                border-radius: 8px;
+                overflow: hidden;
+            ">
+            <thead>
+                <tr style="background: #2c3e50; color: white;">
+                    <th style="padding: 1rem; text-align: left;">
+                        <input type="checkbox" id="select-all">
+                    </th>
+
+                    <th style="padding: 1rem; text-align: left;">User</th>
+                    <th style="padding: 1rem; text-align: left;">Clip</th>
+                    <th style="padding: 1rem; text-align: left;">Status</th>
+                    <th style="padding: 1rem; text-align: left;">Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for task in tasks %}
+                <tr style="border-bottom: 1px solid #ddd;">
+
+                    <td style="padding: 1rem;">
+                        <input type="checkbox" name="task_ids" value="{{ task.id }}" class="select-item">
+                    </td>
+
+                    <td style="padding: 1rem;">
+                        {{ task.user.username }}
+                    </td>
+
+                    <td style="padding: 1rem;">
+                        Clip {{ task.clip.scene_index }}
+                    </td>
+
+                    <td style="padding: 1rem;">
+
+                        {% if task.status == 'flagged' %}
+                        <span style="
+                                background: #e74c3c;
+                                color: white;
+                                padding: 0.25rem 0.75rem;
+                                border-radius: 3px;
+                            ">
+                            {{ task.status }}
+                        </span>
+
+                        {% else %}
+                        <span style="
+                                background: #f39c12;
+                                color: white;
+                                padding: 0.25rem 0.75rem;
+                                border-radius: 3px;
+                            ">
+                            {{ task.status }}
+                        </span>
+                        {% endif %}
+
+                    </td>
+
+                    <td style="padding: 1rem;">
+                        <a href="{% url 'admin_panel:review_task' task.id %}"
+                            style="color: #3498db; text-decoration: none;">
+                            Review
+                        </a>
+                    </td>
+
+                </tr>
+
+                {% empty %}
+                <tr>
+                    <td colspan="5" style="padding: 1rem; text-align: center;">
+                        No flagged tasks
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </form>
+</div>
+
+<script>
+    document.getElementById("select-all").addEventListener("change", function (e) {
+        const checked = e.target.checked;
+
+        document.querySelectorAll(".select-item").forEach(cb => {
+            cb.checked = checked;
+        });
+    });
+</script>
+
+{% endblock %}

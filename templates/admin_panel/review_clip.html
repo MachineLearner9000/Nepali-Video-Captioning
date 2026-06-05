@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Review Task{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-12 col-lg-8">
+        <h1 class="mb-4">Review Flagged Task</h1>
+
+        <div class="card shadow-sm border-0 mb-4">
+            <div class="card-body p-4">
+                <h2 class="h5 mb-3">Clip Playback</h2>
+                
+                <div class="ratio ratio-16x9 bg-black mb-4">
+                    <iframe src="{{ task.clip.youtube_embed_url }}" allowfullscreen allow="autoplay"></iframe>
+                </div>
+
+                <h2 class="h5 mb-3">Task Details</h2>
+                <ul class="list-group list-group-flush mb-4">
+                    <li class="list-group-item px-0"><strong>User:</strong> {{ task.user.username }}</li>
+                    <li class="list-group-item px-0"><strong>Clip:</strong> Clip {{ task.clip.scene_index }} ({{ task.clip.start_time|floatformat:1 }}s – {{ task.clip.end_time|floatformat:1 }}s)</li>
+                    <li class="list-group-item px-0"><strong>Status:</strong> <span class="badge bg-warning text-dark">{{ task.status }}</span></li>
+                    <li class="list-group-item px-0"><strong>Reason:</strong> <span class="badge bg-danger">{{ task.flag_reason }}</span></li>
+                    {% if task.flag_note %}
+                    <li class="list-group-item px-0"><strong>Note:</strong> {{ task.flag_note }}</li>
+                    {% endif %}
+                </ul>
+
+                <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                    <a href="{% url 'admin_panel:approve_flag' task.id %}" class="btn btn-danger btn-lg px-4 me-md-2">Approve & Deactivate Clip</a>
+                    <a href="{% url 'admin_panel:dismiss_flag' task.id %}" class="btn btn-secondary btn-lg px-4 me-md-2">Dismiss</a>
+                    <a href="{% url 'admin_panel:flagged_list' %}" class="btn btn-outline-primary btn-lg px-4 ms-md-auto">Back</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
