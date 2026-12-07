@@ -10,8 +10,10 @@ dependencies = [
     "django-apscheduler>=0.6.2",
     "whitenoise>=6.6.0",
     "pillow>=10.0.0",
+    "google-genai>=0.1.0",
+    "python-dotenv>=1.0.0",
+    "curl_cffi>=0.16.0",
 ]
-
 [tool.uv]
 dev-dependencies = [
     "django-debug-toolbar",

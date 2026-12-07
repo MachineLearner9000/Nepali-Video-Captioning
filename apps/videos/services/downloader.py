@@ -16,12 +16,14 @@ def download_video(youtube_url: str, video_id: str):
         import yt_dlp
         output_path = PROCESSING_DIR / f"{video_id}.mp4"
         base_ydl_opts = {
-            "format": "bestvideo[ext=mp4][height<=720]+bestaudio[ext=m4a]/mp4",
+            "format": "bestvideo[height<=720]+bestaudio/best[height<=720]/best",
             "outtmpl": str(output_path.with_suffix("")),
             "merge_output_format": "mp4",
             "quiet": True,
             "no_warnings": True,
             "retries": 3,
+            "js_runtimes": {"node": {}},
+            "remote_components": ["ejs:github"],
         }
         
         info = None
@@ -29,8 +31,13 @@ def download_video(youtube_url: str, video_id: str):
         success = False
         last_error = None
         
-        # Try different browsers to bypass bot detection. Chrome locks the DB if open.
-        browsers_to_try = [("chrome",), ("edge",), ("firefox",), ("brave",), None]
+        cookie_path = Path("cookies.txt")
+        if cookie_path.exists():
+            base_ydl_opts["cookiefile"] = str(cookie_path)
+            browsers_to_try = [None]
+        else:
+            # Try different browsers to bypass bot detection. Chrome locks the DB if open.
+            browsers_to_try = [("chrome",), ("edge",), ("firefox",), ("brave",), None]
         
         for browser in browsers_to_try:
             ydl_opts = base_ydl_opts.copy()
@@ -74,7 +81,7 @@ def download_video(youtube_url: str, video_id: str):
                     continue
                     
         if not success:
-            raise last_error
+            raise last_error or Exception("Failed to download video")
                 
         final = PROCESSING_DIR / f"{video_id}.mp4"
         return final, title

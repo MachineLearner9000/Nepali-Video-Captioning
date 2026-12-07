@@ -1,0 +1,39 @@
+# Python / Virtualenv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# Secrets & Cookies
+cookies.txt
+
+# Logs & Scratch Outputs
+*.log
+agent_err.txt
+agent_out.txt
+prompt_test.txt
+test_unicode.txt
+
+# Database Backups & Archives
+db_backup.sqlite3
+*.zip
+
+# Videos, Downloads & Local Datasets
+temp_downloads/
+local_videos/
+vid_captioning/
+dataset_clips_fixed/
+*.mp4
+*.m4a
+*.part
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Local Tooling
+.qodo/
